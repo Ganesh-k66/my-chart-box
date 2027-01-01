@@ -32,7 +32,7 @@ SHOP_INFO_FILE = os.path.join(BASE_DIR, "shop_info.txt")
 
 # Default model is Meta Llama 3.3 70B. Override in .env if your Groq tier needs
 # a different model (see the note in .env / README about Llama availability).
-GROQ_MODEL = os.getenv("GROQ_MODEL", "meta-llama/llama-prompt-guard-2-22m")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-20bm")
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "").strip()
 PORT = int(os.getenv("PORT", "5000"))
 
