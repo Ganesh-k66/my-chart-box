@@ -189,11 +189,13 @@ from xml.sax.saxutils import escape
 
 @app.post("/whatsapp")
 def whatsapp():
+    print("TWILIO SENT:", dict(flask.request.form), flush=True)
     message = flask.request.form.get("Body", "").strip()
     sender = flask.request.form.get("From", "default")
     reply = get_reply(sender, message) if message else "Please send a text message."
     xml = f"<Response><Message>{escape(reply)}</Message></Response>"
     return flask.Response(xml, mimetype="application/xml")
+
 
 if __name__ == "__main__":
     # host="0.0.0.0" so the server is reachable from other machines / preview proxy.
