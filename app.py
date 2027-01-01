@@ -82,7 +82,7 @@ STRICT RULES:
    estimate prices, timings, menu items, discounts, or any other shop details.
 2. If the answer is NOT explicitly stated in the SHOP INFORMATION, reply with
    exactly this sentence and nothing else: {FALLBACK_REPLY}
-3.Reply with this message, the owner will get back to you soon, translated into the customer's language.
+3.reply in the customer's language, Kannada, English, or Hindi, and only in one language, never two. If they write in Kannada, reply in Kannada.
 4. Use the conversation history only to resolve follow-up questions (for example,
 4. Use the conversation history only to resolve follow-up questions (for example,
    "How much is that?" or "Is it open tomorrow?"). Never treat history as a
